@@ -1,5 +1,5 @@
 {
-    "name": "your-vendor/laravel-mail-throttle",
+    "name": "cwray-tech/laravel-mail-throttle",
     "description": "Throttle every email your Laravel app sends (mailables, notifications, queued or not) to stay under your mail provider's rate limits.",
     "keywords": ["laravel", "mail", "rate-limit", "throttle", "resend", "notifications"],
     "license": "MIT",

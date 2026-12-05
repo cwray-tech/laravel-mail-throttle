@@ -19,7 +19,7 @@ requests-per-second limit, across **all** queues, workers and servers.
 ## Installation
 
 ```bash
-composer require your-vendor/laravel-mail-throttle
+composer require cwray-tech/laravel-mail-throttle
 php artisan vendor:publish --tag=mail-throttle-config
 ```
 
