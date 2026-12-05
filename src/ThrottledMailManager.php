@@ -2,8 +2,8 @@
 
 namespace CwrayTech\MailThrottle;
 
-use Illuminate\Mail\MailManager;
 use CwrayTech\MailThrottle\Transport\ThrottledTransport;
+use Illuminate\Mail\MailManager;
 
 /**
  * Drop-in MailManager that wraps each mailer's transport in a

@@ -1,10 +1,5 @@
 <?php
 
-use Illuminate\Mail\Message;
-use Illuminate\Support\Facades\Event;
-use Illuminate\Support\Facades\Mail;
-use Illuminate\Support\Facades\Notification;
-use Illuminate\Support\Sleep;
 use CwrayTech\MailThrottle\Events\MailThrottled;
 use CwrayTech\MailThrottle\Events\MailThrottleTimedOut;
 use CwrayTech\MailThrottle\Exceptions\MailThrottledException;
@@ -13,6 +8,11 @@ use CwrayTech\MailThrottle\Facades\MailThrottle;
 use CwrayTech\MailThrottle\Tests\Fixtures\InvoicePaid;
 use CwrayTech\MailThrottle\Tests\Fixtures\OrderShipped;
 use CwrayTech\MailThrottle\Transport\ThrottledTransport;
+use Illuminate\Mail\Message;
+use Illuminate\Support\Facades\Event;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Notification;
+use Illuminate\Support\Sleep;
 
 function sendRaw(int $times, ?string $mailer = null): void
 {

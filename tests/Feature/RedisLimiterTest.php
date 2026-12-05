@@ -1,11 +1,13 @@
 <?php
 
-use Illuminate\Mail\Message;
-use Illuminate\Support\Facades\Mail;
-use Illuminate\Support\Facades\Redis;
 use CwrayTech\MailThrottle\Limiter\LimiterConfig;
 use CwrayTech\MailThrottle\Limiter\RateLimiter;
 use CwrayTech\MailThrottle\Limiter\RedisSlidingWindowLimiter;
+use CwrayTech\MailThrottle\MailThrottle;
+use Illuminate\Mail\Message;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Redis;
+use Illuminate\Support\Sleep;
 
 const TEST_REDIS_PORT = 6390;
 
@@ -84,10 +86,10 @@ it('expires its key once every window has passed', function () {
 });
 
 it('throttles real sends through redis', function () {
-    \Illuminate\Support\Sleep::fake(false); // real time: Redis uses its own clock
+    Sleep::fake(false); // real time: Redis uses its own clock
 
     config()->set('mail-throttle.limiters.resend', ['windows' => [['max' => 2, 'seconds' => 0.3]]]);
-    app()->forgetInstance(\CwrayTech\MailThrottle\MailThrottle::class);
+    app()->forgetInstance(MailThrottle::class);
 
     $started = microtime(true);
 

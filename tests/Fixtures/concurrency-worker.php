@@ -7,10 +7,10 @@
  * Usage: php concurrency-worker.php <port> <prefix> <sends> <start-at-microtime>
  */
 
-use Illuminate\Contracts\Redis\Factory;
-use Illuminate\Redis\Connections\PhpRedisConnection;
 use CwrayTech\MailThrottle\Limiter\LimiterConfig;
 use CwrayTech\MailThrottle\Limiter\RedisSlidingWindowLimiter;
+use Illuminate\Contracts\Redis\Factory;
+use Illuminate\Redis\Connections\PhpRedisConnection;
 
 require __DIR__.'/../../vendor/autoload.php';
 

@@ -2,8 +2,8 @@
 
 namespace CwrayTech\MailThrottle\Commands;
 
-use Illuminate\Console\Command;
 use CwrayTech\MailThrottle\MailThrottle;
+use Illuminate\Console\Command;
 
 class StatusCommand extends Command
 {

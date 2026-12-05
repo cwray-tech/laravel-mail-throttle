@@ -3,15 +3,15 @@
 namespace CwrayTech\MailThrottle;
 
 use Closure;
-use Illuminate\Contracts\Events\Dispatcher;
-use Illuminate\Support\Sleep;
-use InvalidArgumentException;
 use CwrayTech\MailThrottle\Events\MailThrottled;
 use CwrayTech\MailThrottle\Events\MailThrottleTimedOut;
 use CwrayTech\MailThrottle\Exceptions\MailThrottledException;
 use CwrayTech\MailThrottle\Exceptions\MailThrottleTimeoutException;
 use CwrayTech\MailThrottle\Limiter\LimiterConfig;
 use CwrayTech\MailThrottle\Limiter\RateLimiter;
+use Illuminate\Contracts\Events\Dispatcher;
+use Illuminate\Support\Sleep;
+use InvalidArgumentException;
 
 /**
  * Central service: resolves which limiter a mailer uses and blocks (or

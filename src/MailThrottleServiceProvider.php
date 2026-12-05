@@ -2,13 +2,13 @@
 
 namespace CwrayTech\MailThrottle;
 
+use CwrayTech\MailThrottle\Limiter\CacheLockLimiter;
+use CwrayTech\MailThrottle\Limiter\RateLimiter;
+use CwrayTech\MailThrottle\Limiter\RedisSlidingWindowLimiter;
 use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Mail\MailManager;
 use Illuminate\Support\ServiceProvider;
 use InvalidArgumentException;
-use CwrayTech\MailThrottle\Limiter\CacheLockLimiter;
-use CwrayTech\MailThrottle\Limiter\RateLimiter;
-use CwrayTech\MailThrottle\Limiter\RedisSlidingWindowLimiter;
 
 class MailThrottleServiceProvider extends ServiceProvider
 {

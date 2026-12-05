@@ -1,12 +1,12 @@
 <?php
 
+use CwrayTech\MailThrottle\Events\ProviderRateLimited;
 use Illuminate\Mail\Message;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Sleep;
-use CwrayTech\MailThrottle\Events\ProviderRateLimited;
-use Symfony\Component\HttpClient\Response\MockResponse;
 use Symfony\Component\HttpClient\MockHttpClient;
+use Symfony\Component\HttpClient\Response\MockResponse;
 use Symfony\Component\Mailer\Exception\HttpTransportException;
 use Symfony\Component\Mailer\Exception\TransportException;
 

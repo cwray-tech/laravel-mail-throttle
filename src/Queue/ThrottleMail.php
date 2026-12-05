@@ -3,10 +3,10 @@
 namespace CwrayTech\MailThrottle\Queue;
 
 use Closure;
-use Illuminate\Mail\SendQueuedMailable;
 use CwrayTech\MailThrottle\Exceptions\MailThrottledException;
 use CwrayTech\MailThrottle\Limiter\LimiterConfig;
 use CwrayTech\MailThrottle\MailThrottle;
+use Illuminate\Mail\SendQueuedMailable;
 
 /**
  * Job middleware for queued mailables and notifications.

@@ -1,10 +1,10 @@
 <?php
 
+use CwrayTech\MailThrottle\Limiter\CacheLockLimiter;
+use CwrayTech\MailThrottle\Limiter\LimiterConfig;
 use Illuminate\Cache\ArrayStore;
 use Illuminate\Cache\Repository;
 use Illuminate\Support\Carbon;
-use CwrayTech\MailThrottle\Limiter\CacheLockLimiter;
-use CwrayTech\MailThrottle\Limiter\LimiterConfig;
 
 beforeEach(function () {
     Carbon::setTestNow(Carbon::parse('2026-01-01 00:00:00'));

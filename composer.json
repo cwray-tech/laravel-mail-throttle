@@ -1,7 +1,14 @@
 {
     "name": "cwray-tech/laravel-mail-throttle",
     "description": "Throttle every email your Laravel app sends (mailables, notifications, queued or not) to stay under your mail provider's rate limits.",
-    "keywords": ["laravel", "mail", "rate-limit", "throttle", "resend", "notifications"],
+    "keywords": [
+        "laravel",
+        "mail",
+        "rate-limit",
+        "throttle",
+        "resend",
+        "notifications"
+    ],
     "license": "MIT",
     "type": "library",
     "require": {
@@ -16,6 +23,7 @@
         "symfony/mailer": "^7.0|^8.0"
     },
     "require-dev": {
+        "laravel/pint": "^1.32",
         "orchestra/testbench": "^10.0|^11.0",
         "pestphp/pest": "^3.0|^4.0",
         "symfony/http-client": "^7.0|^8.0"
@@ -34,7 +42,9 @@
         }
     },
     "scripts": {
-        "test": "vendor/bin/pest"
+        "test": "vendor/bin/pest",
+        "format": "vendor/bin/pint",
+        "lint": "vendor/bin/pint --test"
     },
     "extra": {
         "laravel": {
