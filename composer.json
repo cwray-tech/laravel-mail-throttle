@@ -6,17 +6,17 @@
     "type": "library",
     "require": {
         "php": "^8.2",
-        "illuminate/cache": "^11.0|^12.0|^13.0",
-        "illuminate/console": "^11.0|^12.0|^13.0",
-        "illuminate/contracts": "^11.0|^12.0|^13.0",
-        "illuminate/mail": "^11.0|^12.0|^13.0",
-        "illuminate/queue": "^11.0|^12.0|^13.0",
-        "illuminate/redis": "^11.0|^12.0|^13.0",
-        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/cache": "^12.0|^13.0",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/mail": "^12.0|^13.0",
+        "illuminate/queue": "^12.0|^13.0",
+        "illuminate/redis": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
         "symfony/mailer": "^7.0|^8.0"
     },
     "require-dev": {
-        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "orchestra/testbench": "^10.0|^11.0",
         "pestphp/pest": "^3.0|^4.0",
         "symfony/http-client": "^7.0|^8.0"
     },

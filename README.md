@@ -23,7 +23,7 @@ composer require your-vendor/laravel-mail-throttle
 php artisan vendor:publish --tag=mail-throttle-config
 ```
 
-Requires PHP 8.2+, Laravel 11–13, and Redis (recommended) or any cache store that supports atomic
+Requires PHP 8.2+, Laravel 12–13, and Redis (recommended) or any cache store that supports atomic
 locks.
 
 ## Configuration
