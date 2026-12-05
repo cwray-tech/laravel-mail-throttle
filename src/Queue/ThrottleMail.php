@@ -1,12 +1,12 @@
 <?php
 
-namespace MailThrottle\Queue;
+namespace CwrayTech\MailThrottle\Queue;
 
 use Closure;
 use Illuminate\Mail\SendQueuedMailable;
-use MailThrottle\Exceptions\MailThrottledException;
-use MailThrottle\Limiter\LimiterConfig;
-use MailThrottle\MailThrottle;
+use CwrayTech\MailThrottle\Exceptions\MailThrottledException;
+use CwrayTech\MailThrottle\Limiter\LimiterConfig;
+use CwrayTech\MailThrottle\MailThrottle;
 
 /**
  * Job middleware for queued mailables and notifications.

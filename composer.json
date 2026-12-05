@@ -25,12 +25,12 @@
     },
     "autoload": {
         "psr-4": {
-            "MailThrottle\\": "src/"
+            "CwrayTech\\MailThrottle\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "MailThrottle\\Tests\\": "tests/"
+            "CwrayTech\\MailThrottle\\Tests\\": "tests/"
         }
     },
     "scripts": {
@@ -39,10 +39,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "MailThrottle\\MailThrottleServiceProvider"
+                "CwrayTech\\MailThrottle\\MailThrottleServiceProvider"
             ],
             "aliases": {
-                "MailThrottle": "MailThrottle\\Facades\\MailThrottle"
+                "MailThrottle": "CwrayTech\\MailThrottle\\Facades\\MailThrottle"
             }
         }
     },

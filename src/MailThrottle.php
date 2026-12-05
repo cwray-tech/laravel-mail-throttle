@@ -1,17 +1,17 @@
 <?php
 
-namespace MailThrottle;
+namespace CwrayTech\MailThrottle;
 
 use Closure;
 use Illuminate\Contracts\Events\Dispatcher;
 use Illuminate\Support\Sleep;
 use InvalidArgumentException;
-use MailThrottle\Events\MailThrottled;
-use MailThrottle\Events\MailThrottleTimedOut;
-use MailThrottle\Exceptions\MailThrottledException;
-use MailThrottle\Exceptions\MailThrottleTimeoutException;
-use MailThrottle\Limiter\LimiterConfig;
-use MailThrottle\Limiter\RateLimiter;
+use CwrayTech\MailThrottle\Events\MailThrottled;
+use CwrayTech\MailThrottle\Events\MailThrottleTimedOut;
+use CwrayTech\MailThrottle\Exceptions\MailThrottledException;
+use CwrayTech\MailThrottle\Exceptions\MailThrottleTimeoutException;
+use CwrayTech\MailThrottle\Limiter\LimiterConfig;
+use CwrayTech\MailThrottle\Limiter\RateLimiter;
 
 /**
  * Central service: resolves which limiter a mailer uses and blocks (or

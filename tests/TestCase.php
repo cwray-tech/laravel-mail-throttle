@@ -1,12 +1,12 @@
 <?php
 
-namespace MailThrottle\Tests;
+namespace CwrayTech\MailThrottle\Tests;
 
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Sleep;
-use MailThrottle\MailThrottleServiceProvider;
-use MailThrottle\Tests\Fixtures\RecordingTransport;
+use CwrayTech\MailThrottle\MailThrottleServiceProvider;
+use CwrayTech\MailThrottle\Tests\Fixtures\RecordingTransport;
 use Orchestra\Testbench\TestCase as Orchestra;
 
 abstract class TestCase extends Orchestra

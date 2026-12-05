@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Limiter;
+namespace CwrayTech\MailThrottle\Limiter;
 
 use Illuminate\Contracts\Cache\LockProvider;
 use Illuminate\Contracts\Cache\Repository;

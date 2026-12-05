@@ -1,13 +1,13 @@
 <?php
 
-namespace MailThrottle\Tests\Fixtures;
+namespace CwrayTech\MailThrottle\Tests\Fixtures;
 
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Mail\Mailable;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
-use MailThrottle\Concerns\ThrottlesMail;
+use CwrayTech\MailThrottle\Concerns\ThrottlesMail;
 
 class OrderShipped extends Mailable implements ShouldQueue
 {

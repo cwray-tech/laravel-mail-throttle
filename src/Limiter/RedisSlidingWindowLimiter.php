@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Limiter;
+namespace CwrayTech\MailThrottle\Limiter;
 
 use Illuminate\Contracts\Redis\Factory as RedisFactory;
 use Illuminate\Redis\Connections\Connection;

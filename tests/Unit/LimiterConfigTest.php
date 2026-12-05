@@ -1,6 +1,6 @@
 <?php
 
-use MailThrottle\Limiter\LimiterConfig;
+use CwrayTech\MailThrottle\Limiter\LimiterConfig;
 
 it('builds windows from shorthands, sorted shortest first', function () {
     $limiter = LimiterConfig::fromArray('resend', [

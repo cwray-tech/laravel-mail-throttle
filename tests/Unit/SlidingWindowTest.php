@@ -1,7 +1,7 @@
 <?php
 
-use MailThrottle\Limiter\LimiterConfig;
-use MailThrottle\Limiter\SlidingWindow;
+use CwrayTech\MailThrottle\Limiter\LimiterConfig;
+use CwrayTech\MailThrottle\Limiter\SlidingWindow;
 
 beforeEach(function () {
     $this->limiter = LimiterConfig::fromArray('t', ['per_second' => 2, 'per_minute' => 3]);

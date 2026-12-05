@@ -1,8 +1,8 @@
 <?php
 
-namespace MailThrottle\Concerns;
+namespace CwrayTech\MailThrottle\Concerns;
 
-use MailThrottle\Queue\ThrottleMail;
+use CwrayTech\MailThrottle\Queue\ThrottleMail;
 
 /**
  * Add to a queued Mailable or Notification so that, when the mail provider's

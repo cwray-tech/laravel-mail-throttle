@@ -4,7 +4,7 @@ use Illuminate\Mail\Message;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Sleep;
-use MailThrottle\Events\ProviderRateLimited;
+use CwrayTech\MailThrottle\Events\ProviderRateLimited;
 use Symfony\Component\HttpClient\Response\MockResponse;
 use Symfony\Component\HttpClient\MockHttpClient;
 use Symfony\Component\Mailer\Exception\HttpTransportException;

@@ -82,7 +82,7 @@ day limits, waits can get long, so use the queue middleware below.
 ### Queued mail: release instead of sleeping
 
 ```php
-use MailThrottle\Concerns\ThrottlesMail;
+use CwrayTech\MailThrottle\Concerns\ThrottlesMail;
 
 class OrderShipped extends Mailable implements ShouldQueue
 {
@@ -98,7 +98,7 @@ class InvoicePaid extends Notification implements ShouldQueue
 If the next slot is more than `queue.release_when_wait_exceeds` seconds away, the job is released
 back onto the queue (with a little random delay) instead of keeping a worker asleep. It is also
 released if the transport throws a throttle exception. If your class already has a `middleware()`
-method, add `new \MailThrottle\Queue\ThrottleMail` to it instead.
+method, add `new \CwrayTech\MailThrottle\Queue\ThrottleMail` to it instead.
 
 > Laravel counts each release as an attempt. If you expect long waits, give these jobs a generous
 > `$tries` or use `retryUntil()`.
@@ -133,7 +133,7 @@ Events:
 Facade:
 
 ```php
-use MailThrottle\Facades\MailThrottle;
+use CwrayTech\MailThrottle\Facades\MailThrottle;
 
 MailThrottle::usage('resend');        // [['window' => Window, 'used' => 1], ...]
 MailThrottle::availableIn('resend');  // ms until a slot frees up

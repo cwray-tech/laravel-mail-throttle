@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Events;
+namespace CwrayTech\MailThrottle\Events;
 
 /**
  * A send had to wait for a free slot before going out.

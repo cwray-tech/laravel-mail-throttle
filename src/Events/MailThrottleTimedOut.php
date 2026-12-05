@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Events;
+namespace CwrayTech\MailThrottle\Events;
 
 /**
  * A send gave up waiting for a slot (a MailThrottleTimeoutException follows).

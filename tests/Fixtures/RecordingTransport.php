@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Tests\Fixtures;
+namespace CwrayTech\MailThrottle\Tests\Fixtures;
 
 use Illuminate\Support\Carbon;
 use Symfony\Component\Mailer\Envelope;

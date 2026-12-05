@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Transport;
+namespace CwrayTech\MailThrottle\Transport;
 
 use Closure;
 use Symfony\Component\Mailer\Exception\HttpTransportException;

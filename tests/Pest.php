@@ -1,7 +1,7 @@
 <?php
 
-use MailThrottle\Limiter\Window;
-use MailThrottle\Tests\TestCase;
+use CwrayTech\MailThrottle\Limiter\Window;
+use CwrayTech\MailThrottle\Tests\TestCase;
 
 uses(TestCase::class)->in('Feature');
 

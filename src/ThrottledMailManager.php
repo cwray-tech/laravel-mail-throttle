@@ -1,9 +1,9 @@
 <?php
 
-namespace MailThrottle;
+namespace CwrayTech\MailThrottle;
 
 use Illuminate\Mail\MailManager;
-use MailThrottle\Transport\ThrottledTransport;
+use CwrayTech\MailThrottle\Transport\ThrottledTransport;
 
 /**
  * Drop-in MailManager that wraps each mailer's transport in a

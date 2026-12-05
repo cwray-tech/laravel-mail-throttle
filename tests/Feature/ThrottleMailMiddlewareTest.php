@@ -3,10 +3,10 @@
 use Illuminate\Mail\SendQueuedMailable;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Queue;
-use MailThrottle\Facades\MailThrottle;
-use MailThrottle\Queue\ThrottleMail;
-use MailThrottle\Tests\Fixtures\InvoicePaid;
-use MailThrottle\Tests\Fixtures\OrderShipped;
+use CwrayTech\MailThrottle\Facades\MailThrottle;
+use CwrayTech\MailThrottle\Queue\ThrottleMail;
+use CwrayTech\MailThrottle\Tests\Fixtures\InvoicePaid;
+use CwrayTech\MailThrottle\Tests\Fixtures\OrderShipped;
 
 function fillMinuteWindow(): void
 {
@@ -45,7 +45,7 @@ it('runs the job when the wait is short', function () {
 
 it('releases the job when the wait is longer than the threshold', function () {
     config()->set('mail-throttle.queue.release_jitter_seconds', 0);
-    app()->forgetInstance(\MailThrottle\MailThrottle::class);
+    app()->forgetInstance(\CwrayTech\MailThrottle\MailThrottle::class);
     fillMinuteWindow();
 
     $job = fakeJob();
@@ -62,11 +62,11 @@ it('releases the job when the wait is longer than the threshold', function () {
 it('releases the job when the transport throws a throttle exception', function () {
     config()->set('mail-throttle.strategy', 'exception');
     config()->set('mail-throttle.queue.release_jitter_seconds', 0);
-    app()->forgetInstance(\MailThrottle\MailThrottle::class);
+    app()->forgetInstance(\CwrayTech\MailThrottle\MailThrottle::class);
 
     $job = fakeJob();
 
-    (new ThrottleMail)->handle($job, fn () => throw new \MailThrottle\Exceptions\MailThrottledException('resend', 'resend', 1500));
+    (new ThrottleMail)->handle($job, fn () => throw new \CwrayTech\MailThrottle\Exceptions\MailThrottledException('resend', 'resend', 1500));
 
     expect($job->releasedFor)->toBe(2);
 });

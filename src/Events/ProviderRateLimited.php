@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Events;
+namespace CwrayTech\MailThrottle\Events;
 
 use Throwable;
 

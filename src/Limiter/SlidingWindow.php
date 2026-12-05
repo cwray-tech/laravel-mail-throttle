@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Limiter;
+namespace CwrayTech\MailThrottle\Limiter;
 
 /**
  * Pure sliding-window-log maths, shared by the PHP-side limiters.

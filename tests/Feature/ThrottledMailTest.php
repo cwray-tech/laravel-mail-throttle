@@ -5,14 +5,14 @@ use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Sleep;
-use MailThrottle\Events\MailThrottled;
-use MailThrottle\Events\MailThrottleTimedOut;
-use MailThrottle\Exceptions\MailThrottledException;
-use MailThrottle\Exceptions\MailThrottleTimeoutException;
-use MailThrottle\Facades\MailThrottle;
-use MailThrottle\Tests\Fixtures\InvoicePaid;
-use MailThrottle\Tests\Fixtures\OrderShipped;
-use MailThrottle\Transport\ThrottledTransport;
+use CwrayTech\MailThrottle\Events\MailThrottled;
+use CwrayTech\MailThrottle\Events\MailThrottleTimedOut;
+use CwrayTech\MailThrottle\Exceptions\MailThrottledException;
+use CwrayTech\MailThrottle\Exceptions\MailThrottleTimeoutException;
+use CwrayTech\MailThrottle\Facades\MailThrottle;
+use CwrayTech\MailThrottle\Tests\Fixtures\InvoicePaid;
+use CwrayTech\MailThrottle\Tests\Fixtures\OrderShipped;
+use CwrayTech\MailThrottle\Transport\ThrottledTransport;
 
 function sendRaw(int $times, ?string $mailer = null): void
 {

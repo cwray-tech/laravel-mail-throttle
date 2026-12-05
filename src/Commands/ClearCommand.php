@@ -1,9 +1,9 @@
 <?php
 
-namespace MailThrottle\Commands;
+namespace CwrayTech\MailThrottle\Commands;
 
 use Illuminate\Console\Command;
-use MailThrottle\MailThrottle;
+use CwrayTech\MailThrottle\MailThrottle;
 
 class ClearCommand extends Command
 {

@@ -9,8 +9,8 @@
 
 use Illuminate\Contracts\Redis\Factory;
 use Illuminate\Redis\Connections\PhpRedisConnection;
-use MailThrottle\Limiter\LimiterConfig;
-use MailThrottle\Limiter\RedisSlidingWindowLimiter;
+use CwrayTech\MailThrottle\Limiter\LimiterConfig;
+use CwrayTech\MailThrottle\Limiter\RedisSlidingWindowLimiter;
 
 require __DIR__.'/../../vendor/autoload.php';
 

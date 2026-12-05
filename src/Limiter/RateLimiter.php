@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Limiter;
+namespace CwrayTech\MailThrottle\Limiter;
 
 interface RateLimiter
 {

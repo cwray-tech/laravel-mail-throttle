@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Exceptions;
+namespace CwrayTech\MailThrottle\Exceptions;
 
 /**
  * Thrown by the "wait" strategy when no slot frees up within max_wait_seconds.

@@ -1,11 +1,11 @@
 <?php
 
-namespace MailThrottle\Transport;
+namespace CwrayTech\MailThrottle\Transport;
 
 use Illuminate\Contracts\Events\Dispatcher;
-use MailThrottle\Events\ProviderRateLimited;
-use MailThrottle\Limiter\LimiterConfig;
-use MailThrottle\MailThrottle;
+use CwrayTech\MailThrottle\Events\ProviderRateLimited;
+use CwrayTech\MailThrottle\Limiter\LimiterConfig;
+use CwrayTech\MailThrottle\MailThrottle;
 use Symfony\Component\Mailer\Envelope;
 use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
 use Symfony\Component\Mailer\SentMessage;

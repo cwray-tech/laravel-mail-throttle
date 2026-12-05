@@ -1,6 +1,6 @@
 <?php
 
-use MailThrottle\Facades\MailThrottle;
+use CwrayTech\MailThrottle\Facades\MailThrottle;
 
 it('shows usage per limiter', function () {
     MailThrottle::acquire(MailThrottle::limiter('resend'));

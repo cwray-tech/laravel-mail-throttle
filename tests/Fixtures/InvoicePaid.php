@@ -1,12 +1,12 @@
 <?php
 
-namespace MailThrottle\Tests\Fixtures;
+namespace CwrayTech\MailThrottle\Tests\Fixtures;
 
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Notifications\Notification;
-use MailThrottle\Concerns\ThrottlesMail;
+use CwrayTech\MailThrottle\Concerns\ThrottlesMail;
 
 class InvoicePaid extends Notification implements ShouldQueue
 {

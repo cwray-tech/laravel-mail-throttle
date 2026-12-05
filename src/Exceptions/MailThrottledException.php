@@ -1,6 +1,6 @@
 <?php
 
-namespace MailThrottle\Exceptions;
+namespace CwrayTech\MailThrottle\Exceptions;
 
 use RuntimeException;
 
